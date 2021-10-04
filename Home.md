@@ -7,7 +7,8 @@
 2.https://youtu.be/3sg4NahyhW8 þetta er knob stjórn
 
 5.3
-1.rafhlaða Tæki sem getur breytt efnaorku í raforku. þétti Rafmagns íhlutur notaður til að geyma orku. Ólíkt rafhlöðum, sem geyma orku efnafræðilega, geyma þéttir orku líkamlega, í formi mjög eins og truflanir rafmagn.
+1.rafhlaða Tæki sem getur breytt efnaorku í raforku. þétti Rafmagns íhlutur notaður til að geyma orku. Ólíkt rafhlöðum, sem geyma orku efnafræðilega, 
+ geyma þéttir orku líkamlega, í formi mjög eins og truflanir rafmagn.
 2. skautaðir þéttir þurfa að vera tengdir við jákveðið afl og neikvæða snúran þarf að vera tengd við jörð ,Óskautaðar þéttir geta verið tengdir á hvaða hátt sem er.
 3.Tilgangur þéttisins er að búa til fjölfasa aflgjafa úr einfasa aflgjafa
 
